@@ -1,5 +1,5 @@
 
-# Information
+# lemmatizer
 
 <!-- badges: start -->
 
