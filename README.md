@@ -1,5 +1,5 @@
 
-# DeepLearningCapstoneProject_IBM
+# Information
 
 <!-- badges: start -->
 
