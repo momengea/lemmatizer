@@ -1,19 +1,19 @@
 
-# gtools R package
+# DeepLearningCapstoneProject_IBM
 
 <!-- badges: start -->
 
 [![Project Status: Active - The project has reached a stable, usable
 state and is being actively
 developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
-[![R-CMD-check](https://github.com/r-gregmisc/gtools/workflows/R-CMD-check/badge.svg)](https://github.com/r-gregmisc/gtools/actions)
-[![](https://www.r-pkg.org/badges/version/gtools)](https://www.r-pkg.org/pkg/gtools)
+[![R-CMD-check](https://github.com/r-gregmisc/DeepLearningCapstoneProject_IBM/workflows/R-CMD-check/badge.svg)](https://github.com/r-gregmisc/DeepLearningCapstoneProject_IBM/actions)
+[![](https://www.r-pkg.org/badges/version/DeepLearningCapstoneProject_IBM)](https://www.r-pkg.org/pkg/DeepLearningCapstoneProject_IBM)
 [![CRAN RStudio mirror
-downloads](https://cranlogs.r-pkg.org/badges/gtools)](https://www.r-pkg.org/pkg/gtools)
+downloads](https://cranlogs.r-pkg.org/badges/DeepLearningCapstoneProject_IBM)](https://www.r-pkg.org/pkg/DeepLearningCapstoneProject_IBM)
 
 <!-- badges: end -->
 
-The `gtools` R package provides functions to assist in R programming,
+The `DeepLearningCapstoneProject_IBM` R package provides functions to assist in R programming,
 including:
 
 -   assist in developing, updating, and maintaining R and R packages
@@ -49,16 +49,16 @@ including:
 
 ## Installation
 
-You can install the released version of gtools from
+You can install the released version of DeepLearningCapstoneProject_IBM from
 [CRAN](https://CRAN.R-project.org) with:
 
 ``` r
-install.packages("gtools")
+install.packages("DeepLearningCapstoneProject_IBM")
 ```
 
 And the development version from [GitHub](https://github.com/) with:
 
 ``` r
 # install.packages("devtools")
-devtools::install_github("r-gregmisc/gtools")
+devtools::install_github("r-gregmisc/DeepLearningCapstoneProject_IBM")
 ```
